@@ -28,7 +28,7 @@
 | 025 | Shilian |
 | 027 | Otto |
 | 028 | Hyperius |
-| 029 | Red Hair Girl |
+| 029 | Valynn |
 | 030 | Juelle |
 | 032 | ??? |
 | 101 | Victus |
@@ -165,6 +165,6 @@
 | 297 |  |
 | 298 |  |
 | 299 |  |
-| 300 |  |
+| 908 | Argenti |
 | 301 | Male MC |
 | 302 | Female MC |
