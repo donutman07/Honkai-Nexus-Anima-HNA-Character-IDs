@@ -30,6 +30,7 @@
 | 028 | Hyperius |
 | 029 | Valynn |
 | 030 | Juelle |
+| 031 | Verita |
 | 032 | Celestia |
 | 101 | Victus |
 | 102 |  |
@@ -61,7 +62,7 @@
 | 128 |  |
 | 129 |  |
 | 130 |  |
-| 131 |  |
+| 131 | Malheur |
 | 132 |  |
 | 133 |  |
 | 134 | Damach |
@@ -79,11 +80,11 @@
 | 211 |  |
 | 212 |  |
 | 213 |  |
-| 214 | Amorphirion |
+| 214 | Amorphiron |
 | 215 |  |
 | 216 | Prabhas |
 | 217 | Armand |
-| 218 |  |
+| 218 | Big Boss Daddy |
 | 219 |  |
 | 220 |  |
 | 221 |  |
@@ -97,7 +98,7 @@
 | 229 | Parayaya |
 | 230 |  |
 | 231 |  |
-| 232 |  |
+| 232 | The General |
 | 233 |  |
 | 234 | Sir Champion |
 | 235 |  |
