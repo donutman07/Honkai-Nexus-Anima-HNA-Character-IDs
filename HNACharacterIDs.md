@@ -30,7 +30,7 @@
 | 028 | Hyperius |
 | 029 | Valynn |
 | 030 | Juelle |
-| 032 | ??? |
+| 032 | Celestia |
 | 101 | Victus |
 | 102 |  |
 | 103 | Kumyo Kyo / Nonimir |
