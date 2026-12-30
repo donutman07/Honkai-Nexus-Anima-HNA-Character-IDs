@@ -26,6 +26,7 @@
 | 023 | Lou F. Y |
 | 024 | Ginny |
 | 025 | Shilian |
+| 026 | Zempler |
 | 027 | Otto |
 | 028 | Hyperius |
 | 029 | Valynn |
